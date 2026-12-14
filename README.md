@@ -9,6 +9,10 @@ This repository holds one self-contained notebook that answers that question on 
 <p align="center">
   <img src="figures/timelines.png" width="900" alt="Predicted vs. ground-truth phase timelines for five test surgeries">
 </p>
+
+<p align="center">
+  <img src="figures/phase_video_834.gif" width="900" alt="Live prediction results with 92% accuracies.">
+</p>
  
 ---
  
